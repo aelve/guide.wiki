@@ -1,5 +1,3 @@
-# Tests
-
 There are tests in the `tests/` folder.
 
 To run tests, do `stack test`. You'll need Selenium server running.
