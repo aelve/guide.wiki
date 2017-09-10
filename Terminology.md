@@ -1,6 +1,6 @@
-* Guide
+* Guide (or “Aelve Guide”, but not “Aelve” because “Aelve” is the name of the company)
   * Wikis (e.g. `/haskell`)
-    * Categories (e.g. “Strings” or “Arrays”); **divided into grandcategories for convenience**
+    * Categories (e.g. `Strings` or `Arrays`); **divided into grandcategories for convenience**
         * Description
         * Items; **divided into groups for convenience**
           * Summary
