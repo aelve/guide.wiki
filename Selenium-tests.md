@@ -20,10 +20,10 @@ Instructions assume Ubuntu 16.04/16.10, but package managers for your distributi
     
     Obtain the standalone server from the [Selenium downloads page](http://docs.seleniumhq.org/download/).
 
-    Using the current download link (as of Feb 2. 2017) to download it to your home directory:
+    Using the current download link (as of Oct 8. 2017) to download it to your home directory:
 
     ```
-    wget https://goo.gl/Lyo36k -o ~/selenium-server-standalone.jar
+    wget https://goo.gl/21wWg8 -o ~/selenium-server-standalone.jar
     ```
 
 
